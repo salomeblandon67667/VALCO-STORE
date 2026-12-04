@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VALCO STORE: belleza, tecnología y estilo.">
+  <title>VALCO STORE</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-theme="women">
+
+  <div class="announcement">
+    ENVÍO GRATIS EN COMPRAS SUPERIORES A $180.000 · COMPRA FÁCIL Y SEGURA
+  </div>
+
+  <header class="site-header">
+
+    <button class="icon-button mobile-menu" id="mobileMenu">☰</button>
+
+    <a class="brand" href="#">
+      VALCO<span> STORE</span>
+      <small>BEAUTY & TECH</small>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio">Inicio</a>
+      <button class="nav-link active" data-section="women">Mujeres</button>
+      <button class="nav-link" data-section="men">Hombres</button>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#prediccion">Predicción de ventas</a>
+    </nav>
+
+    <div class="header-actions">
+
+      <label class="search-wrap">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Buscar productos...">
+      </label>
+
+      <button class="icon-button cart-trigger" id="openCart">
+        ♡
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- BANNER PRINCIPAL -->
+
+    <section class="hero" id="hero">
+
+      <div class="hero-copy">
+
+        <span class="eyebrow" id="heroEyebrow">
+          NUEVA TEMPORADA · MUJER
+        </span>
+
+        <h1 id="heroTitle">
+          Tu belleza,<br>
+          <em>tu esencia.</em>
+        </h1>
+
+        <p id="heroText">
+          Pequeños detalles que hacen brillar tu mejor versión.
+          Descubre tus nuevos favoritos.
+        </p>
+
+        <a class="primary-button" href="#catalogo" id="heroButton">
+          EXPLORAR COLECCIÓN →
+        </a>
+
+      </div>
+
+      <div class="hero-image" id="heroImage"></div>
+
+      <div class="hero-index">
+        <span>01</span> / 02
+      </div>
+
+    </section>
+
+    <!-- CATEGORÍAS -->
+
+    <section class="category-strip">
+
+      <div class="section-heading compact">
+
+        <span class="eyebrow">DESCUBRE TU FAVORITO</span>
+
+        <h2>Compra por categoría</h2>
+
+      </div>
+
+      <div class="category-list" id="categoryList"></div>
+
+    </section>
+
+    <!-- PRODUCTOS DESTACADOS -->
+
+    <section class="featured section-pad">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="eyebrow">SELECCIÓN VALCO</span>
+          <h2>Favoritos de la semana</h2>
+        </div>
+
+        <a href="#catalogo" class="text-link">
+          Ver todo →
+        </a>
+
+      </div>
+
+      <div class="product-grid" id="featuredGrid"></div>
+
+    </section>
+
+    <!-- BANNER PROMOCIONAL -->
+
+    <section class="promo-banner" id="promoBanner">
+
+      <div>
+
+        <span class="eyebrow">UN DETALLE PARA TI</span>
+
+        <h2 id="promoTitle">
+          Haz espacio para<br>
+          lo extraordinario.
+        </h2>
+
+        <p id="promoText">
+          Encuentra eso que estabas buscando.
+        </p>
+
+      </div>
+
+      <a href="#catalogo" class="outline-button">
+        DESCUBRIR MÁS →
+      </a>
+
+    </section>
+
+    <!-- CATÁLOGO -->
+
+    <section class="catalog section-pad" id="catalogo">
+
+      <div class="section-heading catalog-heading">
+
+        <div>
+          <span class="eyebrow">ENCUENTRA LO QUE AMAS</span>
+          <h2>Nuestro catálogo</h2>
+        </div>
+
+        <div class="catalog-tools">
+
+          <select id="categoryFilter">
+            <option value="all">Todas las categorías</option>
+          </select>
+
+          <select id="sortSelect">
+            <option value="featured">Destacados</option>
+            <option value="low">Menor precio</option>
+            <option value="high">Mayor precio</option>
+          </select>
+
+        </div>
+
+      </div>
+
+      <p class="results-count" id="resultsCount"></p>
+
+      <div class="product-grid" id="catalogGrid"></div>
+
+      <p class="empty-state" id="emptyState" hidden>
+        No encontramos productos con esa búsqueda.
+      </p>
+
+    </section>
+
+    <!-- SIMULADOR DE VENTAS -->
+
+    <section class="forecast-section section-pad" id="prediccion">
+
+      <div class="forecast-intro">
+
+        <span class="eyebrow">HERRAMIENTA PARA TU NEGOCIO</span>
+
+        <h2>
+          Anticipa tus<br>
+          <em>próximas ventas.</em>
+        </h2>
+
+        <p>
+          Ingresa las unidades vendidas durante las últimas tres
+          semanas y obtén una estimación para la siguiente semana.
+        </p>
+
+        <div class="forecast-note">
+          La proyección usa una tendencia lineal sencilla.
+          Es una estimación orientativa, no una garantía de ventas.
+        </div>
+
+      </div>
+
+      <div class="forecast-card">
+
+        <h3>Simulador de ventas</h3>
+
+        <p class="muted">
+          Completa tus resultados de las últimas semanas.
+        </p>
+
+        <div class="forecast-inputs">
+
+          <label>
+            Semana 1
+            <div class="input-suffix">
+              <input type="number" id="week1" min="0" value="18">
+              <span>unid.</span>
+            </div>
+          </label>
+
+          <label>
+            Semana 2
+            <div class="input-suffix">
+              <input type="number" id="week2" min="0" value="24">
+              <span>unid.</span>
+            </div>
+          </label>
+
+          <label>
+            Semana 3
+            <div class="input-suffix">
+              <input type="number" id="week3" min="0" value="30">
+              <span>unid.</span>
+            </div>
+          </label>
+
+          <label>
+            Precio promedio por unidad
+            <div class="input-suffix">
+              <span>$</span>
+              <input type="number" id="unitPrice" min="0" value="45000">
+            </div>
+          </label>
+
+        </div>
+
+        <button class="primary-button calculate-button" id="calculateForecast">
+          CALCULAR PREDICCIÓN →
+        </button>
+
+        <div class="forecast-results">
+
+          <div>
+            <span>Unidades estimadas</span>
+            <strong id="forecastUnits">36</strong>
+          </div>
+
+          <div>
+            <span>Ingresos estimados</span>
+            <strong id="forecastRevenue">$1.620.000</strong>
+          </div>
+
+        </div>
+
+        <div class="chart-wrap">
+          <canvas id="salesChart"></canvas>
+        </div>
+
+        <div class="chart-legend">
+          <span><i class="dot actual"></i> Ventas ingresadas</span>
+          <span><i class="dot estimate"></i> Estimación</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SUSCRIPCIÓN -->
+
+    <section class="newsletter">
+
+      <span class="eyebrow">QUÉDATE CERCA</span>
+
+      <h2>Lo nuevo de VALCO, en tu correo.</h2>
+
+      <p>
+        Suscríbete para conocer lanzamientos, novedades y promociones.
+      </p>
+
+      <form id="newsletterForm">
+
+        <input
+          type="email"
+          placeholder="Tu correo electrónico"
+          required
+        >
+
+        <button type="submit">
+          SUSCRIBIRME →
+        </button>
+
+      </form>
+
+      <small id="newsletterMessage"></small>
+
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+
+  <footer class="site-footer">
+
+    <a class="brand footer-brand" href="#">
+      VALCO<span> STORE</span>
+      <small>BEAUTY & TECH</small>
+    </a>
+
+    <p>
+      Tu estilo, tu mundo. Encuentra lo que te inspira.
+    </p>
+
+    <div class="footer-links">
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#prediccion">Simulador de ventas</a>
+    </div>
+
+    <small>© 2026 VALCO STORE. Proyecto demostrativo.</small>
+
+  </footer>
+
+  <!-- CARRITO -->
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+
+    <div class="drawer-header">
+
+      <div>
+        <span class="eyebrow">TU SELECCIÓN</span>
+        <h2>Mi carrito <span id="drawerCount">(0)</span></h2>
+      </div>
+
+      <button class="icon-button" id="closeCart">✕</button>
+
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+
+      <div class="subtotal">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0</strong>
+      </div>
+
+      <p>
+        Los costos de envío se calculan al finalizar la compra.
+      </p>
+
+      <button class="primary-button checkout-button" id="checkoutButton">
+        CONTINUAR COMPRA →
+      </button>
+
+      <small id="checkoutMessage"></small>
+
+    </div>
+
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
